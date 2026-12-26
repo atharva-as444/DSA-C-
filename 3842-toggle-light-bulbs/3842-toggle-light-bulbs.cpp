@@ -10,8 +10,8 @@ public:
    
 vector<int>fin;
   for(auto it : mp){
-     if(it.second % 2 == 0){continue;}
-     else {fin.push_back(it.first);}
+     if(it.second % 2 != 0){fin.push_back(it.first);}
+
   }
 
 
