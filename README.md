@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/atharva-as444/DSA-C-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/atharva-as444/DSA-C-/tree/master/3894-traffic-signal-color) |
 ## Greedy
 |  |
 | ------- |
@@ -50,4 +51,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/atharva-as444/DSA-C-/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/atharva-as444/DSA-C-/tree/master/3894-traffic-signal-color) |
+## Math
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/atharva-as444/DSA-C-/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
