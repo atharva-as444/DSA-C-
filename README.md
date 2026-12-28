@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/atharva-as444/DSA-C-/tree/master/0349-intersection-of-two-arrays) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/atharva-as444/DSA-C-/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [2404-most-frequent-even-element](https://github.com/atharva-as444/DSA-C-/tree/master/2404-most-frequent-even-element) |
+| [2496-maximum-value-of-a-string-in-an-array](https://github.com/atharva-as444/DSA-C-/tree/master/2496-maximum-value-of-a-string-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/atharva-as444/DSA-C-/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
@@ -22,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [2496-maximum-value-of-a-string-in-an-array](https://github.com/atharva-as444/DSA-C-/tree/master/2496-maximum-value-of-a-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/atharva-as444/DSA-C-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3894-traffic-signal-color](https://github.com/atharva-as444/DSA-C-/tree/master/3894-traffic-signal-color) |
 ## Greedy
