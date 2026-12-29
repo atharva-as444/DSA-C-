@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/atharva-as444/DSA-C-/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [2404-most-frequent-even-element](https://github.com/atharva-as444/DSA-C-/tree/master/2404-most-frequent-even-element) |
 | [2496-maximum-value-of-a-string-in-an-array](https://github.com/atharva-as444/DSA-C-/tree/master/2496-maximum-value-of-a-string-in-an-array) |
+| [3423-maximum-difference-between-adjacent-elements-in-a-circular-array](https://github.com/atharva-as444/DSA-C-/tree/master/3423-maximum-difference-between-adjacent-elements-in-a-circular-array) |
 | [3842-toggle-light-bulbs](https://github.com/atharva-as444/DSA-C-/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
