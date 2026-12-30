@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/atharva-as444/DSA-C-/tree/master/0349-intersection-of-two-arrays) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/atharva-as444/DSA-C-/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/atharva-as444/DSA-C-/tree/master/2053-kth-distinct-string-in-an-array) |
+| [2085-count-common-words-with-one-occurrence](https://github.com/atharva-as444/DSA-C-/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2341-maximum-number-of-pairs-in-array](https://github.com/atharva-as444/DSA-C-/tree/master/2341-maximum-number-of-pairs-in-array) |
 | [2404-most-frequent-even-element](https://github.com/atharva-as444/DSA-C-/tree/master/2404-most-frequent-even-element) |
 | [2496-maximum-value-of-a-string-in-an-array](https://github.com/atharva-as444/DSA-C-/tree/master/2496-maximum-value-of-a-string-in-an-array) |
@@ -21,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/atharva-as444/DSA-C-/tree/master/0001-two-sum) |
 | [0349-intersection-of-two-arrays](https://github.com/atharva-as444/DSA-C-/tree/master/0349-intersection-of-two-arrays) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/atharva-as444/DSA-C-/tree/master/2053-kth-distinct-string-in-an-array) |
+| [2085-count-common-words-with-one-occurrence](https://github.com/atharva-as444/DSA-C-/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2341-maximum-number-of-pairs-in-array](https://github.com/atharva-as444/DSA-C-/tree/master/2341-maximum-number-of-pairs-in-array) |
 | [2404-most-frequent-even-element](https://github.com/atharva-as444/DSA-C-/tree/master/2404-most-frequent-even-element) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/atharva-as444/DSA-C-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -29,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2053-kth-distinct-string-in-an-array](https://github.com/atharva-as444/DSA-C-/tree/master/2053-kth-distinct-string-in-an-array) |
+| [2085-count-common-words-with-one-occurrence](https://github.com/atharva-as444/DSA-C-/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2496-maximum-value-of-a-string-in-an-array](https://github.com/atharva-as444/DSA-C-/tree/master/2496-maximum-value-of-a-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/atharva-as444/DSA-C-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3894-traffic-signal-color](https://github.com/atharva-as444/DSA-C-/tree/master/3894-traffic-signal-color) |
@@ -46,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2053-kth-distinct-string-in-an-array](https://github.com/atharva-as444/DSA-C-/tree/master/2053-kth-distinct-string-in-an-array) |
+| [2085-count-common-words-with-one-occurrence](https://github.com/atharva-as444/DSA-C-/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2341-maximum-number-of-pairs-in-array](https://github.com/atharva-as444/DSA-C-/tree/master/2341-maximum-number-of-pairs-in-array) |
 | [2404-most-frequent-even-element](https://github.com/atharva-as444/DSA-C-/tree/master/2404-most-frequent-even-element) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/atharva-as444/DSA-C-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
