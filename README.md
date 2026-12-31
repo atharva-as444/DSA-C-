@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2496-maximum-value-of-a-string-in-an-array](https://github.com/atharva-as444/DSA-C-/tree/master/2496-maximum-value-of-a-string-in-an-array) |
 | [3423-maximum-difference-between-adjacent-elements-in-a-circular-array](https://github.com/atharva-as444/DSA-C-/tree/master/3423-maximum-difference-between-adjacent-elements-in-a-circular-array) |
 | [3842-toggle-light-bulbs](https://github.com/atharva-as444/DSA-C-/tree/master/3842-toggle-light-bulbs) |
+| [3898-find-the-degree-of-each-vertex](https://github.com/atharva-as444/DSA-C-/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Hash Table
 |  |
 | ------- |
@@ -82,4 +83,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/atharva-as444/DSA-C-/tree/master/1791-find-center-of-star-graph) |
+| [3898-find-the-degree-of-each-vertex](https://github.com/atharva-as444/DSA-C-/tree/master/3898-find-the-degree-of-each-vertex) |
+## Matrix
+|  |
+| ------- |
+| [3898-find-the-degree-of-each-vertex](https://github.com/atharva-as444/DSA-C-/tree/master/3898-find-the-degree-of-each-vertex) |
 <!---LeetCode Topics End-->
